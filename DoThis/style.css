@@ -1,0 +1,61 @@
+body{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+body{
+    background-color:#f8f8f8;
+    align-items: center;
+    margin: 0px 40px;
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    background-color: white;
+    padding: 20px 60px;
+    border-bottom: 1px solid #e5e7eb;
+}
+.nav-buttons {
+    padding: 10px 20px;
+    cursor: pointer;
+}
+.Home{
+    background-color: #7b3fe4;
+    color: white;
+    padding: 10px 20px;
+    border-color: lightpurple;
+    border-radius:8px;
+}
+.Logout{
+    background-color: #7b3fe4;
+    color: white;
+    padding: 10px 20px;
+    border-color: rgb(161, 161, 203);
+    border-radius:8px;
+}
+.hero{
+    background-color: magenta;
+    padding: 20px;
+    text-align:left;
+    margin-bottom: 20px;
+}
+.icon-box1{
+    display:grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 40px;
+
+
+}
+.icon-features1{
+    background-color:lightgrey;
+}
+.icon-box2{
+    display:grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap:20px;
+
+}
+.icon-features2{
+    background-color: lightgrey;
+}

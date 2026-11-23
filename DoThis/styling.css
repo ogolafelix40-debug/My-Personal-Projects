@@ -1,0 +1,68 @@
+body{
+font-family: Arial;
+background-color:#f6f6f6;
+margin:0;
+}
+
+/* Navigation bar */
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 30px;
+background:white;
+box-shadow:0 2px 5px rgba(0,0,0,0.1);
+}
+
+.nav-buttons button{
+padding:8px 15px;
+margin-left:10px;
+border:none;
+border-radius:6px;
+cursor:pointer;
+}
+
+.home-btn{
+background:#d946ef;
+color:white;
+}
+
+/* Hero section */
+.hero{
+display:flex;
+justify-content:center;
+align-items:center;
+height:80vh;
+}
+
+/* Form container */
+.form-container{
+background:white;
+padding:30px;
+border-radius:10px;
+width:500px;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Inputs */
+form input,
+form select{
+width:100%;
+padding:10px;
+margin-top:5px;
+margin-bottom:15px;
+border-radius:6px;
+border:1px solid #ccc;
+}
+
+/* Button */
+form button{
+background:#d946ef;
+color:white;
+border:none;
+padding:12px;
+width:100%;
+border-radius:6px;
+cursor:pointer;
+font-weight:bold;
+}

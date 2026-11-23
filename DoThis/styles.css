@@ -1,0 +1,192 @@
+body{
+    margin: 0;
+    padding:0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    background-color:rgb(237, 223, 226);
+}
+body{
+    align-items: center;
+    margin:0px 40px;
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: cnter;
+    background-color: #f8f8f8;
+    padding: 15px 30px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+
+}
+.nav-buttons{
+    cursor: pointer;
+
+}
+.header{
+    padding: 5px 15px;
+    text-align:center;
+    display: flex;
+    flex-direction: row;
+    gap: 20px; 
+    font-family:sans-serif; 
+}
+.this{
+    padding:5px 10px;
+    background-color: white;
+    border-radius: 8px;
+    align-items: center;
+    font-size:10px;
+
+}
+.icon-box{
+    background-color: violet;
+    align-items: center;
+    padding: 8px 15px;
+    border-radius: 8px;
+    font-size: 10px;
+   
+}
+ 
+.back{
+    padding: 10px 20px;
+    background-color: white;
+    border-color: #7b3fe4;
+    border-radius: 8px;
+}
+.home{
+    padding: 10px 20px;
+    background-color: violet;
+    border-color:#7b3fe4;
+    border-radius: 8px;
+}
+.hero{
+margin-bottom: 40px;
+}
+.hero-form{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    border-radius: 8px;
+
+}
+.input-box{
+    display: flex;
+    flex-direction: column;
+
+}
+.input-box label{
+    padding: 10px;
+    font-size: 14px;
+}
+.input-box input{
+    font-size: 12px;
+    color:  #333;
+    margin-top: 4px;
+}
+.weekly{
+    padding: 10px 20px;
+    background-color: violet;
+    border-radius: 8px;
+    border: none;
+
+}
+.sub{ 
+    margin-bottom: 40px;
+    background-color:white;
+}
+.menu{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    max-width: 800px;
+}
+.header{
+    text-align: center;
+    font-weight: bold;
+    font-family: 
+}
+.originality{
+    font-weight: bold;
+    font-family: Georgia, serif;
+}
+hr{
+    border: none;
+    border-bottom: 2px solid black;
+    padding-bottom: 5px;
+}
+.whole-container{
+    background-color: white;
+    padding: 20px;
+    margin-top:20px;
+    border-radius: 15px;
+    border-top: 2px solid violet;
+    margin-bottom: 50px;
+    border-left:4px solid violet;
+    padding-left: 15px;
+    border-right:4px solid violet;
+    padding-right: 15px;
+    border-bottom: 4px solid violet;
+}
+.findlist{
+    border-bottom: 4px solid violet;
+    margin-bottom: 60px;
+    border-left: 4px solid violet;
+    padding: 15px;
+    border-right: 4px solid violet;
+    border-radius: 12px;
+    border-top: 2px solid violet;
+    background-color:white;
+}
+.find{
+    border: none;
+    padding: 15px 30px;
+    background-color: violet;
+    font-weight: bold;
+    font-family:  ;
+    border-radius: 8px;
+}
+.find1{
+    border-bottom: 1px solid black;
+}
+.find2{
+    border-bottom: 2px solid black;
+
+}
+.doit{
+    font-weight: bold;
+
+}
+.italic{
+    font-style: italic;
+}
+p{
+    margin: 2px 0;
+}
+.menu{
+    padding: 5px;
+}
+.help{
+    background-color: white;
+    padding: 10px 20px;
+    border-radius: 10px; 
+    margin-bottom:20px;
+
+}
+.form{
+    display: flex;
+    flex-direction: column;
+    gap:10px;
+    margin-bottom: 20px;
+}
+.tess{
+    border-bottom: 1px solid black;
+}
+.login-form input::placeholder{
+    color: grey;
+    padding:20px 40px;
+
+}
+
+
+
